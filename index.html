@@ -1,0 +1,327 @@
+```html
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MJ Construction | Industrial Machinery Export, MJ Food Products &amp; Koliwada Digital Print</title>
+  <meta name="description" content="MJ Construction - Merchant Exporter of SS316/SS304 Vibro Sifter, Pulverizer, Ribbon Blender &amp; Storage Tanks. Sister Divisions: MJ Food Products (Chips, Wafers &amp; Spices) and Koliwada Digital Print (Flex, Banners, Books &amp; Magazines)." />
+
+  <!-- Google Fonts: Inter & Roboto -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome 6 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'Roboto', 'sans-serif'],
+          },
+          colors: {
+            brandRed: '#B8292F',
+            brandRedDark: '#921c21',
+            brandNavy: '#13315c',
+            brandNavyDark: '#0b1e3a',
+            brandSlate: '#f5f7fa',
+            brandDark: '#1b222c',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    .card-hover {
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 30px -8px rgba(19, 49, 92, 0.16);
+    }
+    .vertical-tab {
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+    }
+    .division-view {
+      animation: fadeInView 0.28s ease-out;
+    }
+    @keyframes fadeInView {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body class="bg-brandSlate text-slate-800 font-sans antialiased selection:bg-brandRed selection:text-white">
+
+  <!-- =========================================================
+       1. TOP CRIMSON UTILITY BAR
+       ========================================================= -->
+  <div class="bg-brandRed text-white text-xs sm:text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-col sm:flex-row items-center justify-between gap-2">
+      <div class="flex items-center gap-2 font-medium tracking-wide">
+        <i class="fa-regular fa-clock text-red-200"></i>
+        <span>Monday - Saturday: 9:00 AM - 7:00 PM (IST)</span>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
+        <a href="tel:+919876543210" class="flex items-center gap-1.5 hover:text-red-200 transition">
+          <i class="fa-solid fa-phone text-xs"></i>
+          <span>+91 98765 43210</span>
+        </a>
+        <a href="mailto:export@mjconstruction.in" class="flex items-center gap-1.5 hover:text-red-200 transition">
+          <i class="fa-solid fa-envelope text-xs"></i>
+          <span>export@mjconstruction.in</span>
+        </a>
+        <div class="hidden md:flex items-center gap-3 pl-2 border-l border-red-400/40">
+          <a href="#contact" aria-label="LinkedIn" class="hover:text-red-200 transition"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="#contact" aria-label="Facebook" class="hover:text-red-200 transition"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="hover:text-red-200 transition"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       2. STICKY MAIN NAVIGATION BAR WITH DIVISION SWITCHERS
+       ========================================================= -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Brand Logo Badge -->
+        <button onclick="switchDivision('construction')" class="flex items-center gap-3 text-left focus:outline-none group">
+          <div class="w-12 h-12 rounded-lg bg-gradient-to-br from-brandDark via-[#381820] to-brandRed flex flex-col items-center justify-center text-white shadow-md border border-red-900/30 shrink-0">
+            <i class="fa-solid fa-industry text-sm text-red-300 mb-0.5"></i>
+            <span class="text-[11px] font-extrabold tracking-tight leading-none">MJC</span>
+            <span class="text-[7px] font-semibold tracking-widest uppercase text-slate-300 leading-none mt-0.5">Group</span>
+          </div>
+          <div>
+            <span id="headerBrandTitle" class="block text-base sm:text-xl font-extrabold text-brandNavy tracking-tight leading-none">MJ CONSTRUCTION</span>
+            <span id="headerBrandSub" class="block text-[10px] sm:text-[11px] font-semibold text-slate-500 uppercase tracking-wider mt-1">Process Machinery &amp; Engineering Exports</span>
+          </div>
+        </button>
+
+        <!-- Desktop Navigation Links + Quick Division Switchers -->
+        <nav class="hidden xl:flex items-center gap-5 text-sm font-semibold text-slate-700">
+          <button onclick="switchDivision('construction')" id="nav-btn-construction" class="nav-div-link text-brandRed font-bold transition">Home (MJ Construction)</button>
+          <a href="#about-section" onclick="switchDivision('construction')" class="hover:text-brandRed transition">About</a>
+          <a href="#machinery-products" onclick="switchDivision('construction')" class="hover:text-brandRed transition">Our Products</a>
+          <button onclick="switchDivision('food')" id="nav-btn-food" class="nav-div-link px-3 py-1.5 rounded-lg bg-amber-50 text-amber-800 border border-amber-200 hover:bg-amber-600 hover:text-white transition flex items-center gap-1.5">
+            <i class="fa-solid fa-bowl-food text-xs"></i>
+            <span>MJ Food Products</span>
+          </button>
+          <button onclick="switchDivision('print')" id="nav-btn-print" class="nav-div-link px-3 py-1.5 rounded-lg bg-indigo-50 text-indigo-800 border border-indigo-200 hover:bg-indigo-700 hover:text-white transition flex items-center gap-1.5">
+            <i class="fa-solid fa-print text-xs"></i>
+            <span>Koliwada Digital Print</span>
+          </button>
+        </nav>
+
+        <!-- Right CTA: Request a Quote -->
+        <div class="hidden sm:flex items-center gap-2">
+          <button onclick="openQuoteModal('MJ Construction', 'Industrial Machinery Export Enquiry')" class="px-5 py-2.5 rounded-lg bg-brandRed hover:bg-brandRedDark text-white text-xs sm:text-sm font-bold tracking-wider uppercase shadow-sm transition flex items-center gap-2">
+            <span>Request a Quote</span>
+            <i class="fa-solid fa-chevron-right text-[10px]"></i>
+          </button>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button onclick="toggleMobileMenu()" aria-label="Toggle Menu" class="xl:hidden p-2.5 rounded-lg text-slate-700 hover:bg-slate-100 focus:outline-none">
+          <i class="fa-solid fa-bars text-xl"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobileMenu" class="hidden xl:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+      <button onclick="switchDivision('construction'); toggleMobileMenu();" class="w-full text-left px-3 py-2.5 rounded-lg font-bold text-brandNavy bg-slate-100 flex items-center justify-between">
+        <span><i class="fa-solid fa-gears text-brandRed mr-2"></i>MJ Construction (Machinery Export)</span>
+        <i class="fa-solid fa-chevron-right text-xs"></i>
+      </button>
+      <button onclick="switchDivision('food'); toggleMobileMenu();" class="w-full text-left px-3 py-2.5 rounded-lg font-bold text-amber-900 bg-amber-50 border border-amber-200 flex items-center justify-between">
+        <span><i class="fa-solid fa-bowl-food text-amber-600 mr-2"></i>MJ Food Products (Chips &amp; Wafers)</span>
+        <i class="fa-solid fa-chevron-right text-xs"></i>
+      </button>
+      <button onclick="switchDivision('print'); toggleMobileMenu();" class="w-full text-left px-3 py-2.5 rounded-lg font-bold text-indigo-900 bg-indigo-50 border border-indigo-200 flex items-center justify-between">
+        <span><i class="fa-solid fa-print text-indigo-600 mr-2"></i>Koliwada Digital Print (Flex &amp; Books)</span>
+        <i class="fa-solid fa-chevron-right text-xs"></i>
+      </button>
+      <div class="pt-2">
+        <button onclick="toggleMobileMenu(); openQuoteModal('MJ Construction', 'General Business Quotation');" class="w-full py-3 rounded-lg bg-brandRed text-white font-bold text-sm uppercase tracking-wider">
+          Request a Quote
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       VIEW 1: MJ CONSTRUCTION (PRIMARY INDUSTRIAL MACHINERY EXPORT DIVISION)
+       ===================================================================== -->
+  <main id="view-construction" class="division-view">
+
+    <!-- HERO BANNER -->
+    <section class="relative bg-brandNavy text-white overflow-hidden">
+      <div class="absolute inset-0">
+        <img
+          src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1800&q=80"
+          onerror="this.src='https://placehold.co/1800x750/13315c/ffffff?text=MJ+Construction+Industrial+Machinery+Export'"
+          alt="MJ Construction Stainless Steel Processing Machinery"
+          class="w-full h-full object-cover object-center opacity-35"
+        />
+        <div class="absolute inset-0 bg-gradient-to-r from-[#0b1e3a]/95 via-[#13315c]/85 to-[#13315c]/65"></div>
+      </div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+        <div class="max-w-3xl">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/20 text-xs sm:text-sm font-semibold text-red-200 mb-5 backdrop-blur-sm">
+            <span class="w-2 h-2 rounded-full bg-brandRed"></span>
+            <span>MJ Construction &bull; Engineering &amp; Merchant Export Division (Mumbai, India)</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-[1.15] text-white">
+            Your Partner in High-Quality <span class="text-red-400">Industrial &amp; Processing Machinery</span>
+          </h1>
+
+          <p class="mt-4 text-base sm:text-lg text-slate-200 leading-relaxed max-w-2xl">
+            Trusted Indian exporter &amp; supplier of cGMP <strong>SS316 / SS304 Vibro Sifters</strong>, <strong>Industrial Pulverizers</strong>, <strong>Ribbon Blenders</strong>, and <strong>Stainless Steel Storage &amp; Mixing Tanks</strong> for Pharmaceutical, Food, Spice, and Chemical plants worldwide.
+          </p>
+
+          <!-- Primary CTA Buttons -->
+          <div class="mt-8 flex flex-wrap items-center gap-3.5">
+            <a href="#machinery-products" class="px-6 py-3.5 rounded-lg bg-brandRed hover:bg-brandRedDark text-white font-bold text-sm shadow-lg transition flex items-center gap-2">
+              <span>Explore Machinery</span>
+              <i class="fa-solid fa-arrow-down text-xs"></i>
+            </a>
+            <button onclick="openQuoteModal('MJ Construction', 'FOB / CIF Machinery Export Quotation')" class="px-6 py-3.5 rounded-lg bg-white hover:bg-slate-100 text-brandNavy font-bold text-sm shadow-lg transition flex items-center gap-2">
+              <i class="fa-solid fa-file-invoice-dollar text-brandRed"></i>
+              <span>Request FOB Quote</span>
+            </button>
+          </div>
+
+          <!-- Quick Division Switcher Buttons right inside Hero -->
+          <div class="mt-8 pt-6 border-t border-white/15">
+            <p class="text-xs uppercase tracking-wider text-slate-300 font-bold mb-3">Visit Our Sister Divisions:</p>
+            <div class="flex flex-wrap items-center gap-3">
+              <button onclick="switchDivision('food')" class="px-4 py-2.5 rounded-lg bg-amber-500 hover:bg-amber-600 text-slate-950 font-extrabold text-xs sm:text-sm shadow transition flex items-center gap-2">
+                <i class="fa-solid fa-bowl-food"></i>
+                <span>MJ Food Products (Chips &amp; Wafers)</span>
+                <i class="fa-solid fa-arrow-right text-xs"></i>
+              </button>
+              <button onclick="switchDivision('print')" class="px-4 py-2.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-extrabold text-xs sm:text-sm shadow transition flex items-center gap-2 border border-indigo-400/40">
+                <i class="fa-solid fa-print"></i>
+                <span>Koliwada Digital Print (Flex, Books &amp; Magazines)</span>
+                <i class="fa-solid fa-arrow-right text-xs"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 HIGHLIGHT CARDS (OVERLAPPING HERO) -->
+    <section class="relative z-10 -mt-10 sm:-mt-14 pb-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Card 1 -->
+          <div class="bg-white rounded-xl p-7 shadow-md border-2 border-brandRed card-hover flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-3 mb-3">
+                <span class="w-1 h-6 bg-brandRed rounded-full"></span>
+                <h3 class="text-lg font-bold text-brandNavy">Technical Consultation</h3>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Complete guidance on machine capacity (kg/hr or liters), mesh micron size, motor HP, and 50Hz/60Hz voltage compatibility tailored to your factory line.
+              </p>
+            </div>
+            <div class="mt-6 flex items-center justify-between">
+              <div class="w-12 h-12 rounded-lg bg-brandRed text-white flex items-center justify-center text-xl shadow-sm">
+                <i class="fa-solid fa-headset"></i>
+              </div>
+              <span class="text-xs font-bold uppercase tracking-wider text-slate-400">01 / Engineering Support</span>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="bg-white rounded-xl p-7 shadow-md border border-slate-200 hover:border-brandRed card-hover flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-3 mb-3">
+                <span class="w-1 h-6 bg-brandRed rounded-full"></span>
+                <h3 class="text-lg font-bold text-brandNavy">Customized SS304/SS316 Solutions</h3>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Backed by certified manufacturing partners, we supply precision-fabricated SS304, SS316, and SS316L cGMP mirror-finish machinery built to order.
+              </p>
+            </div>
+            <div class="mt-6 flex items-center justify-between">
+              <div class="w-12 h-12 rounded-lg bg-brandRed text-white flex items-center justify-center text-xl shadow-sm">
+                <i class="fa-solid fa-sliders"></i>
+              </div>
+              <span class="text-xs font-bold uppercase tracking-wider text-slate-400">02 / Custom Fabrication</span>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="bg-white rounded-xl p-7 shadow-md border border-slate-200 hover:border-brandRed card-hover flex flex-col justify-between">
+            <div>
+              <div class="flex items-center gap-3 mb-3">
+                <span class="w-1 h-6 bg-brandRed rounded-full"></span>
+                <h3 class="text-lg font-bold text-brandNavy">Export Quality &amp; Packing Guarantee</h3>
+              </div>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                Pre-shipment video inspection, ISPM-15 fumigated wooden crate packing, and timely container dispatch from Nhava Sheva (JNPT) Port, Mumbai.
+              </p>
+            </div>
+            <div class="mt-6 flex items-center justify-between">
+              <div class="w-12 h-12 rounded-lg bg-brandRed text-white flex items-center justify-center text-xl shadow-sm">
+                <i class="fa-solid fa-shield-halved"></i>
+              </div>
+              <span class="text-xs font-bold uppercase tracking-wider text-slate-400">03 / Safe Global Delivery</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT MJ CONSTRUCTION -->
+    <section id="about-section" class="py-12 sm:py-16 bg-white border-y border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+          <div class="lg:col-span-7">
+            <div class="flex items-center gap-3 mb-2">
+              <span class="text-xs sm:text-sm font-bold uppercase tracking-widest text-brandRed">Welcome to MJ Construction</span>
+              <span class="w-10 h-0.5 bg-brandRed"></span>
+            </div>
+            <h2 class="text-2xl sm:text-4xl font-extrabold text-brandNavy leading-tight">
+              Your Partner in High-Quality Stainless Steel &amp; Industrial Machinery
+            </h2>
+            <p class="mt-4 text-slate-600 text-sm sm:text-base leading-relaxed">
+              <strong>MJ Construction</strong> is a trusted Indian Merchant Exporter and engineering solutions provider specializing in Pharmaceutical, Food Processing, Spice Grinding, and Chemical Machinery.
+            </p>
+            <p class="mt-3 text-slate-600 text-sm sm:text-base leading-relaxed">
+              Alongside our core industrial engineering &amp; machinery export operations, our group operates two specialized sister ventures—<strong>MJ Food Products</strong> (crispy snacks, potato wafers &amp; spices) and <strong>Koliwada Digital Print</strong> (commercial flex, banners, books &amp; magazines).
+            </p>
+
+            <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm font-medium text-slate-700">
+              <div class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-brandRed"></i><span>DGFT IEC &amp; GST Registered Exporter</span></div>
+              <div class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-brandRed"></i><span>SS304 / SS316L Mill Test Certificates</span></div>
+              <div class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-brandRed"></i><span>50Hz / 60Hz Export Motor Standards</span></div>
+              <div class="flex items-center gap-2.5"><i class="fa-solid fa-circle-check text-brandRed"></i><span>FOB Nhava Sheva (INNSA1) &amp; CIF Support</span></div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="rounded-xl border-4 border-brandRed p-2 bg-brandSlate shadow-lg">
+              <img
+                src="https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=900&q=80"
+                onerror="this.src='https://placehold.co/800x550/13315c/ffffff?text=MJ+Construction+Engineering+Facility'"
+                alt="MJ Construction Stainless Steel Manufacturing Partner"
+                class="w-full h-64 sm:h-72 object-cover rounded-lg"
+              />
+              <div class="mt-2 bg-brandNavy text-white rounded-lg p-3.5 flex items-center justify-between text-xs sm:text-sm">
+                <div>
+                  <span class="block text-red-300 font-bold uppercase text-[10
