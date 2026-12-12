@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>MJ Construction | Industrial Machinery, MJ Food Products &amp; Koliwada Digital Print</title>
-  <meta name="description" content="MJ Construction - Merchant Exporter of SS316/SS304 Vibro Sifter, Pulverizer, Ribbon Blender &amp; Storage Tanks. Sister Divisions: MJ Food Products &amp; Koliwada Digital Print." />
+  <title>MJ Construction | Engineers, Contractors, Manpower &amp; Group Ventures</title>
+  <meta name="description" content="MJ Construction - Fabrication, Piping, Fire Fighting, MEP Work, Manpower Supply &amp; Industrial Machinery. Sister Divisions: MJ Food Products &amp; Koliwada Digital Print." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -15,85 +15,558 @@
       theme: {
         extend: {
           fontFamily: {
-            sans: ['Inter', 'Roboto', 'sans-serif'],
+            sans: ['Plus Jakarta Sans', 'sans-serif'],
           },
           colors: {
-            brandRed: '#E8292F',
-            brandRedDark: '#b91c1c',
-            brandNavy: '#13315c',
-            brandNavyDark: '#0b1e3a',
-            brandSlate: '#f5f7fa',
-            brandDark: '#16222c',
+            mjTeal: '#0f4c5c',
+            mjTealDark: '#09323d',
+            mjAmber: '#d97706',
+            mjCoral: '#e11d48',
+            mjSand: '#f8fafc',
           }
         }
       }
     };
   </script>
   <style>
-    .card-hover {
-      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    .lift-card {
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
     }
-    .card-hover:hover {
+    .lift-card:hover {
       transform: translateY(-4px);
-      box-shadow: 0 14px 30px -8px rgba(19, 49, 92, 0.16);
-    }
-    .vertical-tab {
-      writing-mode: vertical-rl;
-      transform: rotate(180deg);
+      box-shadow: 0 16px 32px -10px rgba(15, 76, 92, 0.16);
     }
   </style>
 </head>
-<body class="bg-white text-slate-800 antialiased selection:bg-brandRed selection:text-white">
+<body class="bg-mjSand text-slate-800 antialiased selection:bg-mjTeal selection:text-white">
 
-  <!-- Top Utility Bar -->
-  <div class="bg-brandRed text-white text-xs sm:text-sm">
+  <!-- Compact Top Info Bar -->
+  <div class="bg-mjTealDark text-slate-200 text-xs">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-2">
-      <div class="flex items-center gap-2 font-medium">
-        <i class="fa-regular fa-clock text-white/90"></i>
-        <span>Monday - Saturday: 9:00 AM - 7:00 PM (IST)</span>
+      <div class="flex flex-wrap items-center gap-4">
+        <span class="font-semibold text-amber-300">GST: 27CLRPN9387B1ZE</span>
+        <span class="hidden sm:inline text-slate-400">|</span>
+        <span class="hidden sm:inline">UDYAM: UDYAM-MH-27-0081258</span>
+        <span class="hidden md:inline text-slate-400">|</span>
+        <span class="hidden md:inline">GeM Id: VQTR260015063595</span>
       </div>
-      <div class="flex flex-wrap items-center gap-4 sm:gap-6">
-        <a href="tel:+917028147792" class="flex items-center gap-1.5 hover:underline font-medium">
-          <i class="fa-solid fa-phone text-xs"></i>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="tel:+917028147792" class="hover:text-white flex items-center gap-1.5 font-medium">
+          <i class="fa-solid fa-phone text-[11px] text-amber-300"></i>
           <span>+91 70281 47792</span>
         </a>
-        <a href="mailto:themjconstruction@gmail.com" class="flex items-center gap-1.5 hover:underline font-medium">
-          <i class="fa-regular fa-envelope text-xs"></i>
+        <a href="mailto:themjconstruction@gmail.com" class="hover:text-white flex items-center gap-1.5 font-medium">
+          <i class="fa-regular fa-envelope text-[11px] text-amber-300"></i>
           <span>themjconstruction@gmail.com</span>
         </a>
-        <div class="hidden md:flex items-center gap-3 pl-2 border-l border-white/30">
-          <a href="#contact-section" onclick="openContactTab()" aria-label="LinkedIn" class="hover:text-white/80 transition"><i class="fa-brands fa-linkedin-in"></i></a>
-          <a href="#contact-section" onclick="openContactTab()" aria-label="Facebook" class="hover:text-white/80 transition"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="#contact-section" onclick="openContactTab()" aria-label="Instagram" class="hover:text-white/80 transition"><i class="fa-brands fa-instagram"></i></a>
-        </div>
       </div>
     </div>
   </div>
 
-  <!-- Sticky Navigation Bar -->
+  <!-- Main Header & Tab Navigation -->
   <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex items-center justify-between h-20 gap-4">
-        <!-- Brand Logo -->
-        <button type="button" onclick="switchDivision('construction')" class="flex items-center gap-3 text-left group cursor-pointer">
-          <div class="w-12 h-12 rounded bg-brandNavy flex flex-col items-center justify-center text-white font-extrabold tracking-tight shadow-sm group-hover:bg-brandNavyDark transition">
-            <span class="text-sm leading-none text-brandRed bg-white px-1.5 py-0.5 rounded-sm mb-0.5">MJ</span>
-            <span class="text-[10px] tracking-wider">GROUP</span>
+        <!-- Brand Identity -->
+        <button type="button" onclick="switchTab('home')" class="flex items-center gap-3 text-left cursor-pointer group">
+          <div class="w-11 h-11 rounded-xl bg-mjTeal text-white flex items-center justify-center font-extrabold text-base shadow-sm group-hover:bg-mjTealDark transition">
+            MJ
           </div>
           <div>
-            <div class="text-lg sm:text-xl font-extrabold text-brandNavy tracking-tight leading-none">MJ CONSTRUCTION</div>
-            <div class="text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-slate-500 mt-1">
-              Process Machinery &bull; Food &bull; Digital Print
+            <div class="text-lg sm:text-xl font-extrabold text-slate-900 tracking-tight leading-none">
+              MJ CONSTRUCTION
+            </div>
+            <div class="text-[11px] font-semibold text-mjTeal mt-1">
+              Engineers, Contractors &amp; Manpower
             </div>
           </div>
         </button>
 
-        <!-- Desktop Navigation -->
-        <nav class="hidden lg:flex items-center gap-5 text-sm font-semibold text-slate-700">
-          <button type="button" onclick="switchDivision('construction')" class="hover:text-brandRed transition cursor-pointer">Home</button>
-          <a href="#about-section" onclick="switchDivision('construction')" class="hover:text-brandRed transition">About</a>
-          <a href="#products-section" onclick="switchDivision('construction')" class="hover:text-brandRed transition">Machinery</a>
-          <button type="button" onclick="switchDivision('food')" class="px-3 py-1.5 rounded bg-amber-50 text-amber-900 border border-amber-200 hover:bg-amber-100 transition cursor-pointer">
-            <i class="fa-solid fa-cookie-bite mr-1 text-amber-600"></i>MJ Food Products
+        <!-- Desktop Tabs -->
+        <nav class="hidden lg:flex items-center gap-1.5 bg-slate-100 p-1 rounded-xl border border-slate-200 text-xs font-bold">
+          <button type="button" id="nav-home" onclick="switchTab('home')" class="px-3.5 py-2 rounded-lg bg-mjTeal text-white cursor-pointer transition">
+            Home
           </button>
-          <button type="button" onclick="switchDivision('print')" class="px-3 py-1.5 rounded bg-blue-50 text-brandNavy border border-blue-200 hover:bg
+          <button type="button" id="nav-food" onclick="switchTab('food')" class="px-3.5 py-2 rounded-lg text-slate-700 hover:bg-white cursor-pointer transition">
+            MJ Food Products
+          </button>
+          <button type="button" id="nav-print" onclick="switchTab('print')" class="px-3.5 py-2 rounded-lg text-slate-700 hover:bg-white cursor-pointer transition">
+            Koliwada Digital Print
+          </button>
+          <button type="button" id="nav-contact" onclick="switchTab('contact')" class="px-3.5 py-2 rounded-lg text-slate-700 hover:bg-white cursor-pointer transition">
+            Contact Us
+          </button>
+        </nav>
+
+        <!-- Action & Mobile Menu Button -->
+        <div class="flex items-center gap-2">
+          <a href="https://wa.me/917028147792?text=Hello%20MJ%20Construction%2C%20I%20would%20like%20to%20enquire." target="_blank" rel="noopener" class="bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold px-3.5 py-2.5 rounded-lg shadow-sm inline-flex items-center gap-1.5 transition">
+            <i class="fa-brands fa-whatsapp text-sm"></i>
+            <span>WhatsApp</span>
+          </a>
+          <button type="button" onclick="toggleMobileNav()" aria-label="Open Menu" class="lg:hidden p-2.5 rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-50">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-nav" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 py-3 space-y-1.5 text-sm font-semibold">
+      <button type="button" onclick="switchTab('home'); toggleMobileNav();" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-slate-100 text-slate-800">Home (MJ Construction)</button>
+      <button type="button" onclick="switchTab('food'); toggleMobileNav();" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-amber-50 text-amber-900">MJ Food Products (Chips, Wafers &amp; Snacks)</button>
+      <button type="button" onclick="switchTab('print'); toggleMobileNav();" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-sky-50 text-mjTeal">Koliwada Digital Print (Flex, Banner, Book &amp; Magazine)</button>
+      <button type="button" onclick="switchTab('contact'); toggleMobileNav();" class="block w-full text-left px-3 py-2 rounded-lg hover:bg-rose-50 text-mjCoral">Contact Us (Address &amp; Inquiry Form)</button>
+    </div>
+  </header>
+
+  <!-- TAB 1: HOME (MJ CONSTRUCTION - FRESH SPLIT HERO + CORE SERVICES + MACHINERY) -->
+  <main id="tab-home">
+    <section class="bg-white border-b border-slate-200">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 lg:py-16 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <!-- Left Copy -->
+        <div class="lg:col-span-7 space-y-5">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-teal-50 text-mjTeal border border-teal-200 text-xs font-bold">
+            <span class="w-2 h-2 rounded-full bg-mjTeal"></span>
+            <span>Fabrication &bull; Piping &bull; Fire Fighting &bull; MEP Work &bull; Manpower Supply</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-[1.15]">
+            Industrial Contracting, Manpower &amp; <span class="text-mjTeal">Process Machinery</span>
+          </h1>
+
+          <p class="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl">
+            <strong>MJ Construction</strong> executes site fabrication, piping, fire fighting, MEP contracting, and skilled manpower supply alongside industrial process machinery and group ventures in food snacks and digital printing.
+          </p>
+
+          <div class="flex flex-wrap gap-3 pt-1">
+            <button type="button" onclick="switchTab('contact')" class="bg-mjTeal hover:bg-mjTealDark text-white text-sm font-bold px-5 py-3 rounded-lg shadow-sm inline-flex items-center gap-2 cursor-pointer transition">
+              <span>Send Inquiry</span>
+              <i class="fa-solid fa-arrow-right text-xs"></i>
+            </button>
+            <button type="button" onclick="switchTab('food')" class="bg-amber-50 hover:bg-amber-100 text-amber-900 border border-amber-300 text-sm font-bold px-4 py-3 rounded-lg inline-flex items-center gap-2 cursor-pointer transition">
+              <i class="fa-solid fa-cookie-bite"></i>
+              <span>MJ Food Products</span>
+            </button>
+            <button type="button" onclick="switchTab('print')" class="bg-slate-100 hover:bg-slate-200 text-slate-900 border border-slate-300 text-sm font-bold px-4 py-3 rounded-lg inline-flex items-center gap-2 cursor-pointer transition">
+              <i class="fa-solid fa-print text-mjTeal"></i>
+              <span>Koliwada Digital Print</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Visual & Registration Card -->
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl overflow-hidden border border-slate-200 shadow-md bg-slate-900">
+            <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&amp;fit=crop&amp;w=1000&amp;q=80" alt="Industrial engineering and fabrication" class="w-full h-56 object-cover opacity-85" />
+            <div class="p-5 bg-white space-y-2.5 text-xs">
+              <div class="flex items-center justify-between border-b border-slate-100 pb-2">
+                <span class="text-slate-500 font-semibold">GST No</span>
+                <span class="font-extrabold text-slate-900">27CLRPN9387B1ZE</span>
+              </div>
+              <div class="flex items-center justify-between border-b border-slate-100 pb-2">
+                <span class="text-slate-500 font-semibold">UDYAM Reg.</span>
+                <span class="font-extrabold text-mjTeal">UDYAM-MH-27-0081258</span>
+              </div>
+              <div class="flex items-center justify-between">
+                <span class="text-slate-500 font-semibold">GeM Seller ID</span>
+                <span class="font-extrabold text-slate-900">VQTR260015063595</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Contracting & Manpower Pillars -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+      <div class="mb-8">
+        <span class="text-xs font-bold uppercase tracking-wider text-mjTeal">Core Capabilities</span>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Engineering, Contracting &amp; Manpower</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-white p-6 rounded-xl border border-slate-200 lift-card">
+          <div class="w-10 h-10 rounded-lg bg-teal-50 text-mjTeal flex items-center justify-center mb-4">
+            <i class="fa-solid fa-wrench"></i>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">Fabrication &amp; Piping</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+            Structural steel fabrication, supports, and process/utility piping execution for industrial plants and commercial projects.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl border border-slate-200 lift-card">
+          <div class="w-10 h-10 rounded-lg bg-rose-50 text-mjCoral flex items-center justify-center mb-4">
+            <i class="fa-solid fa-fire-extinguisher"></i>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">Fire Fighting &amp; MEP Work</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+            Fire protection installations and Mechanical, Electrical &amp; Plumbing (MEP) contracting built for safety and reliability.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl border border-slate-200 lift-card">
+          <div class="w-10 h-10 rounded-lg bg-amber-50 text-mjAmber flex items-center justify-center mb-4">
+            <i class="fa-solid fa-users-gear"></i>
+          </div>
+          <h3 class="text-lg font-bold text-slate-900">Manpower Supply</h3>
+          <p class="text-sm text-slate-600 mt-2 leading-relaxed">
+            Dependable technical, fabrication, and site support manpower deployed according to project schedules.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Industrial Machinery & Export Line -->
+    <section class="bg-white border-t border-slate-200 py-14">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-mjTeal">Equipment &amp; Export</span>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Industrial &amp; Processing Machinery</h2>
+          </div>
+          <button type="button" onclick="switchTab('contact')" class="text-xs font-bold text-mjTeal hover:underline cursor-pointer">
+            Request Machine Quote &rarr;
+          </button>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="rounded-xl border border-slate-200 overflow-hidden bg-mjSand lift-card">
+            <img src="https://images.unsplash.com/photo-1565043666747-69f6646db940?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Vibro Sifter" class="w-full h-40 object-cover" />
+            <div class="p-4">
+              <div class="text-[11px] font-bold text-mjTeal">HS: 84798200</div>
+              <h3 class="font-bold text-slate-900 mt-1">Vibro Sifter</h3>
+              <p class="text-xs text-slate-600 mt-1">Screening &amp; grading for powder, spice, and bulk materials.</p>
+            </div>
+          </div>
+
+          <div class="rounded-xl border border-slate-200 overflow-hidden bg-mjSand lift-card">
+            <img src="https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Pulverizer Mill" class="w-full h-40 object-cover" />
+            <div class="p-4">
+              <div class="text-[11px] font-bold text-mjTeal">HS: 84798200</div>
+              <h3 class="font-bold text-slate-900 mt-1">Pulverizer Mill</h3>
+              <p class="text-xs text-slate-600 mt-1">Fine grinding unit for dry spices, grains, and minerals.</p>
+            </div>
+          </div>
+
+          <div class="rounded-xl border border-slate-200 overflow-hidden bg-mjSand lift-card">
+            <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Ribbon Blender" class="w-full h-40 object-cover" />
+            <div class="p-4">
+              <div class="text-[11px] font-bold text-mjTeal">HS: 84798200</div>
+              <h3 class="font-bold text-slate-900 mt-1">Ribbon Blender</h3>
+              <p class="text-xs text-slate-600 mt-1">Consistent mixing for dry blends, masalas, and compounds.</p>
+            </div>
+          </div>
+
+          <div class="rounded-xl border border-slate-200 overflow-hidden bg-mjSand lift-card">
+            <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Stainless Steel Tanks" class="w-full h-40 object-cover" />
+            <div class="p-4">
+              <div class="text-[11px] font-bold text-mjTeal">HS: 73090090</div>
+              <h3 class="font-bold text-slate-900 mt-1">SS Storage &amp; Process Tanks</h3>
+              <p class="text-xs text-slate-600 mt-1">Fabricated stainless steel vessels for industrial handling.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- TAB 2: MJ FOOD PRODUCTS -->
+  <section id="tab-food" class="hidden py-14 min-h-[65vh]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-slate-200">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-900">Group Venture</span>
+          <h1 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-2">MJ Food Products</h1>
+          <p class="text-sm text-slate-600 mt-1">Chips, wafers, namkeen, and packaged snack items for wholesale and retail supply.</p>
+        </div>
+        <button type="button" onclick="switchTab('home')" class="px-4 py-2.5 rounded-lg bg-white border border-slate-300 text-xs font-bold text-slate-800 hover:bg-slate-50 cursor-pointer">
+          &larr; Back to Home
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-8">
+        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden lift-card">
+          <img src="https://images.unsplash.com/photo-1566478989037-eec170784d0b?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Potato Chips" class="w-full h-44 object-cover" />
+          <div class="p-4">
+            <h3 class="font-bold text-slate-900">Potato Chips</h3>
+            <p class="text-xs text-slate-600 mt-1">Crispy salted and flavoured potato chips in bulk &amp; retail packs.</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden lift-card">
+          <img src="https://images.unsplash.com/photo-1621447504864-d8686e12698c?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Wafers" class="w-full h-44 object-cover" />
+          <div class="p-4">
+            <h3 class="font-bold text-slate-900">Crispy Wafers</h3>
+            <p class="text-xs text-slate-600 mt-1">Light, crunchy wafers suited for shops, events, and distributors.</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden lift-card">
+          <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Namkeen Snacks" class="w-full h-44 object-cover" />
+          <div class="p-4">
+            <h3 class="font-bold text-slate-900">Namkeen &amp; Savouries</h3>
+            <p class="text-xs text-slate-600 mt-1">Traditional snack mixes packed for regular trade supply.</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden lift-card">
+          <img src="https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Spice &amp; Snack Packs" class="w-full h-44 object-cover" />
+          <div class="p-4">
+            <h3 class="font-bold text-slate-900">Spices &amp; Custom Packs</h3>
+            <p class="text-xs text-slate-600 mt-1">Hygienic spice and snack packets for local and bulk buyers.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 3: KOLIWADA DIGITAL PRINT -->
+  <section id="tab-print" class="hidden py-14 min-h-[65vh]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-slate-200">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-teal-100 text-mjTeal">Group Venture</span>
+          <h1 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-2">Koliwada Digital Print</h1>
+          <p class="text-sm text-slate-600 mt-1">Flex banners, display banners, books, catalogues, and magazines.</p>
+        </div>
+        <button type="button" onclick="switchTab('home')" class="px-4 py-2.5 rounded-lg bg-white border border-slate-300 text-xs font-bold text-slate-800 hover:bg-slate-50 cursor-pointer">
+          &larr; Back to Home
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-8">
+        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden lift-card">
+          <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Flex Printing" class="w-full h-44 object-cover" />
+          <div class="p-4">
+            <h3 class="font-bold text-slate-900">Flex Banners</h3>
+            <p class="text-xs text-slate-600 mt-1">Outdoor &amp; indoor flex printing for shops, sites, and promotions.</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden lift-card">
+          <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Display Banners" class="w-full h-44 object-cover" />
+          <div class="p-4">
+            <h3 class="font-bold text-slate-900">Banners &amp; Signage</h3>
+            <p class="text-xs text-slate-600 mt-1">Event backdrops, standees, and commercial display boards.</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden lift-card">
+          <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Book Printing" class="w-full h-44 object-cover" />
+          <div class="p-4">
+            <h3 class="font-bold text-slate-900">Book Printing</h3>
+            <p class="text-xs text-slate-600 mt-1">Clean multi-page printing and binding for books and manuals.</p>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden lift-card">
+          <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&amp;fit=crop&amp;w=800&amp;q=80" alt="Magazine Printing" class="w-full h-44 object-cover" />
+          <div class="p-4">
+            <h3 class="font-bold text-slate-900">Magazines &amp; Brochures</h3>
+            <p class="text-xs text-slate-600 mt-1">Sharp colour magazines, product catalogues, and pamphlets.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TAB 4: CONTACT US (ADDRESS + INQUIRY FORM WITH WHATSAPP & EMAIL) -->
+  <section id="tab-contact" class="hidden py-14 min-h-[65vh]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b border-slate-200">
+        <div>
+          <span class="inline-block px-3 py-1 rounded-full text-xs font-bold bg-rose-100 text-mjCoral">Contact Us Tab</span>
+          <h1 class="text-2xl sm:text-4xl font-extrabold text-slate-900 mt-2">Contact MJ Construction</h1>
+          <p class="text-sm text-slate-600 mt-1">Reach out for contracting, manpower supply, machinery, food snacks, or digital print.</p>
+        </div>
+        <button type="button" onclick="switchTab('home')" class="px-4 py-2.5 rounded-lg bg-white border border-slate-300 text-xs font-bold text-slate-800 hover:bg-slate-50 cursor-pointer">
+          &larr; Back to Home
+        </button>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 mt-8">
+        <!-- Address & Contact Info -->
+        <div class="lg:col-span-5 space-y-5">
+          <div class="bg-white rounded-xl border border-slate-200 p-6 shadow-sm">
+            <h2 class="text-base font-extrabold text-mjTeal flex items-center gap-2">
+              <i class="fa-solid fa-location-dot"></i>
+              <span>Registered Office Address</span>
+            </h2>
+            <p class="text-sm font-semibold text-slate-800 mt-2.5 leading-relaxed">
+              Swami Mahima Building, Off No 103, Dhamote, Neral, Raigad, Maharashtra 410101
+            </p>
+          </div>
+
+          <div class="bg-white rounded-xl border border-slate-200 p-6 shadow-sm space-y-3 text-sm">
+            <h2 class="text-base font-extrabold text-mjTeal">Direct Contact</h2>
+            <div><strong>Phone / WhatsApp:</strong> <a href="tel:+917028147792" class="text-slate-800 hover:underline">+91 70281 47792</a></div>
+            <div><strong>Primary Email:</strong> <a href="mailto:themjconstruction@gmail.com" class="text-slate-800 hover:underline">themjconstruction@gmail.com</a></div>
+            <div><strong>Alternate Email:</strong> <a href="mailto:mjnaagar99@gmail.com" class="text-slate-800 hover:underline">mjnaagar99@gmail.com</a></div>
+            <div class="pt-2 border-t border-slate-100 text-xs text-slate-600 space-y-1">
+              <div><strong>GST No:</strong> 27CLRPN9387B1ZE</div>
+              <div><strong>UDYAM:</strong> UDYAM-MH-27-0081258</div>
+              <div><strong>GeM Seller Id:</strong> VQTR260015063595</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Inquiry Form -->
+        <div class="lg:col-span-7">
+          <div class="bg-white rounded-xl border border-slate-200 p-6 sm:p-8 shadow-sm">
+            <h2 class="text-xl font-extrabold text-slate-900">Inquiry Form</h2>
+            <p class="text-xs text-slate-500 mt-1">Fill your details and submit via <strong>WhatsApp</strong> or <strong>Email</strong>.</p>
+
+            <form id="contact-inquiry-form" onsubmit="submitToWhatsApp(event)" class="mt-5 space-y-4">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Your Name / Company *</label>
+                  <input type="text" id="inq-name" required placeholder="Enter name or company" class="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Phone / WhatsApp *</label>
+                  <input type="tel" id="inq-phone" required placeholder="Enter phone number" class="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Your Email</label>
+                  <input type="email" id="inq-email" placeholder="name@example.com" class="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-700 mb-1">Division / Service *</label>
+                  <select id="inq-division" class="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm bg-white">
+                    <option value="MJ Construction (Fabrication, Piping, Fire Fighting, MEP, Manpower)">MJ Construction (Fabrication, Piping, Fire Fighting, MEP, Manpower)</option>
+                    <option value="MJ Food Products (Chips, Wafers &amp; Snacks)">MJ Food Products (Chips, Wafers &amp; Snacks)</option>
+                    <option value="Koliwada Digital Print (Flex, Banner, Book &amp; Magazine)">Koliwada Digital Print (Flex, Banner, Book &amp; Magazine)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-slate-700 mb-1">Requirement / Message *</label>
+                <textarea id="inq-message" rows="4" required placeholder="Write details, quantity, location, or work scope..." class="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 text-sm"></textarea>
+              </div>
+
+              <div class="flex flex-wrap gap-3 pt-1">
+                <button type="submit" class="bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold px-5 py-2.5 rounded-lg inline-flex items-center gap-2 cursor-pointer">
+                  <i class="fa-brands fa-whatsapp"></i>
+                  <span>Send on WhatsApp</span>
+                </button>
+                <button type="button" onclick="submitToEmail()" class="bg-mjTeal hover:bg-mjTealDark text-white text-sm font-bold px-5 py-2.5 rounded-lg inline-flex items-center gap-2 cursor-pointer">
+                  <i class="fa-regular fa-envelope"></i>
+                  <span>Send via Email</span>
+                </button>
+              </div>
+            </form>
+
+            <div id="inq-feedback" class="hidden mt-4 text-xs font-semibold text-emerald-800 bg-emerald-50 border border-emerald-200 p-3 rounded-lg"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-slate-900 text-slate-300 py-10 mt-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-8 text-xs">
+      <div>
+        <div class="text-white font-extrabold text-sm">MJ CONSTRUCTION</div>
+        <p class="text-slate-400 mt-1.5 leading-relaxed">
+          Engineers, Contractors &amp; Manpower &bull; Fabrication, Piping, Fire Fighting, MEP Work, Manpower Supply.
+        </p>
+        <p class="text-slate-400 mt-2">
+          Group Ventures: MJ Construction | MJ Food Products | Koliwada Digital Print
+        </p>
+      </div>
+      <div>
+        <div class="text-white font-extrabold text-sm">Address &amp; Contact</div>
+        <p class="text-slate-300 mt-1.5 leading-relaxed">
+          Swami Mahima Building, Off No 103, Dhamote, Neral, Raigad, Maharashtra 410101
+        </p>
+        <p class="text-slate-300 mt-2">Phone: +91 70281 47792</p>
+        <p class="text-slate-300 mt-1">Email: themjconstruction@gmail.com</p>
+      </div>
+      <div>
+        <div class="text-white font-extrabold text-sm">Registrations</div>
+        <p class="text-slate-300 mt-1.5">GST No: 27CLRPN9387B1ZE</p>
+        <p class="text-slate-300 mt-1">UDYAM: UDYAM-MH-27-0081258</p>
+        <p class="text-slate-300 mt-1">GeM Seller Id: VQTR260015063595</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function switchTab(tab) {
+      const tabs = ['home', 'food', 'print', 'contact'];
+      tabs.forEach((name) => {
+        const sec = document.getElementById('tab-' + name);
+        const navBtn = document.getElementById('nav-' + name);
+        if (sec) sec.classList.add('hidden');
+        if (navBtn) {
+          navBtn.classList.remove('bg-mjTeal', 'text-white');
+          navBtn.classList.add('text-slate-700', 'hover:bg-white');
+        }
+      });
+
+      const activeSec = document.getElementById('tab-' + tab);
+      const activeBtn = document.getElementById('nav-' + tab);
+      if (activeSec) activeSec.classList.remove('hidden');
+      if (activeBtn) {
+        activeBtn.classList.remove('text-slate-700', 'hover:bg-white');
+        activeBtn.classList.add('bg-mjTeal', 'text-white');
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function toggleMobileNav() {
+      document.getElementById('mobile-nav').classList.toggle('hidden');
+    }
+
+    function readInquiry() {
+      return {
+        name: document.getElementById('inq-name').value.trim(),
+        phone: document.getElementById('inq-phone').value.trim(),
+        email: document.getElementById('inq-email').value.trim(),
+        division: document.getElementById('inq-division').value,
+        message: document.getElementById('inq-message').value.trim(),
+      };
+    }
+
+    function submitToWhatsApp(event) {
+      event.preventDefault();
+      const d = readInquiry();
+      const box = document.getElementById('inq-feedback');
+      box.textContent = 'Opening WhatsApp (+91 70281 47792) with your inquiry...';
+      box.classList.remove('hidden');
+
+      const text = encodeURIComponent(
+        'Hello MJ Construction,\nName: ' + d.name +
+        '\nPhone: ' + d.phone +
+        (d.email ? '\nEmail: ' + d.email : '') +
+        '\nDivision: ' + d.division +
+        '\nDetails: ' + d.message
+      );
+      window.open('https://wa.me/917028147792?text=' + text, '_blank', 'noopener');
+    }
+
+    function submitToEmail() {
+      const d = readInquiry();
+      const box = document.getElementById('inq-feedback');
+      if (!d.name || !d.phone || !d.message) {
+        box.textContent = 'Please fill Name/Company, Phone/WhatsApp, and Requirement/Message first.';
+        box.classList.remove('hidden');
+        return;
+      }
+      box.textContent = 'Opening email client to send inquiry to themjconstruction@gmail.com...';
+      box.classList.remove('hidden');
+
+      const subject = encodeURIComponent('Inquiry - ' + d.division + ' (' + d.name + ')');
+      const body = encodeURIComponent(
+        'Name / Company: ' + d.name +
+        '\nPhone / WhatsApp: ' + d.phone +
+        (d.email ? '\nEmail: ' + d.email : '') +
+        '\nDivision: ' + d.division +
+        '\n\nRequirement:\n' + d.message
+      );
+      window.location.href = 'mailto:themjconstruction@gmail.com?subject=' + subject + '&body=' + body;
+    }
+  </script>
+</body>
+</html>
